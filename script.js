@@ -14,7 +14,7 @@ const site = {
 
 // ===== 作品設定：圖片需放在 img 資料夾 =====
 const artworks = [
-  { title: "2026實彌生日", subtitle: "繪師：醒醒", year: "2026/11/29", category: "紀念", image: "img/2026實彌生日圖.jpg", note: "生日快樂，我們回家吧" },
+  { title: "2026實彌生日", subtitle: "繪師：醒醒", year: "2026/11/29", category: "紀念", image: "img/2026實彌生日圖.png", note: "生日快樂，我們回家吧" },
   { title: "一周年紀念日", subtitle: "繪師：醒醒", year: "2026/10/02", category: "紀念", image: "img/一周年.jpg", note: "一周年也請您繼續留在我的身邊吧" },
   { title: "雛菊生日賀圖", subtitle: "繪師：果果", year: "2026/01/24", category: "慶生", image: "img/2026雛菊生日.png", note: "1/24生日的我只希望24小時中你有1小時屬於我" },
   { title: "實彌生日賀圖", subtitle: "繪師：果果", year: "2025/11/29", category: "慶生", image: "img/2025實彌生日圖.png", note: "你說，翩翩起舞的我們會是今晚舞會的焦點嗎？" },
