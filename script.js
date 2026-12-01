@@ -1,9 +1,4 @@
-// =====================================================
-// 夢向 SANEMI 個人網站
-// 請把這份內容單獨存成 script.js，不要貼進 index.html 或 style.css
-// =====================================================
 
-// ===== 網站文字設定 =====
 const site = {
   name: "夢向",
   latinName: "SANEMI",
@@ -94,7 +89,7 @@ function heroMarkup() {
           ${imageMarkup(artworks[0].image, artworks[0].title)}
           <span class="hero-stamp">夢</span>
         </div>
-        <span class="vertical-note">一周年（繪師：醒醒）</span>
+        <span class="vertical-note">實彌生日（繪師：醒醒）</span>
       </div>
       <div class="hero-bottom">
         <span>01 — SELECTED WORKS</span>
